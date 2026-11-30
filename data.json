@@ -770,6 +770,11 @@
       "description": "Audit for B2B services covering service pages, thought leadership, case studies, and lead generation paths.",
       "url": "https://hawkacademy.co/claude-seo-skills/b2b-seo-audit"
     },
+    "liftable": {
+      "title": "Content Brief & Draft",
+      "description": "Free Claude skill: turns a topic into a content brief and first draft, with gaps marked for your own expertise",
+      "url": "https://hawkacademy.co/claude-seo-skills/content-brief-draft"
+    },
     "link building": {
       "title": "Digital PR for Link Building: Strategies That Scale",
       "description": "Earning high-quality editorial backlinks through data-driven digital PR and newsworthy content campaigns.",
@@ -1470,10 +1475,10 @@
     "backlinks",
     "backlink",
     "dpr",
-    "global",
     "listing",
-    "listings",
+    "global",
     "news",
+    "listings",
     "technical"
   ],
   "youtubeVideos": [
@@ -1514,5 +1519,5 @@
       }
     }
   ],
-  "generatedAt": "2026-11-29T00:59:08.710Z"
+  "generatedAt": "2026-11-30T01:45:06.391Z"
 }
