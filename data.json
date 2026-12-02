@@ -1476,8 +1476,8 @@
     "backlink",
     "dpr",
     "listing",
-    "global",
     "news",
+    "global",
     "listings",
     "technical"
   ],
@@ -1519,5 +1519,5 @@
       }
     }
   ],
-  "generatedAt": "2026-12-01T09:10:42.028Z"
+  "generatedAt": "2026-12-02T15:53:15.755Z"
 }
