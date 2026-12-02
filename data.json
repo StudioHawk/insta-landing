@@ -1065,6 +1065,11 @@
       "description": "Free Claude skill that sorts your Google reviews by service and suburb and writes a proof block for each service page: the best quotes word for word.",
       "url": "https://hawkacademy.co/claude-seo-skills/review-proof-sorter"
     },
+    "quotable": {
+      "title": "AI Clicks Sorter",
+      "description": "Free Claude skill: export Search Console&#x27;s new AI report and see which pages AI Overviews and AI Mode actually send clicks to, sorted into five groups with one thing to do for each.",
+      "url": "https://hawkacademy.co/claude-seo-skills/ai-clicks-sorter"
+    },
     "radar": {
       "title": "How to Measure AI Search Visibility (With Free Tools)",
       "description": "AI visibility is measurable across four layers: crawl, retrieval, citation and traffic. The free measurement stack: Microsoft Clarity, Bing Citation Share, a prompt library and GA4. Set it up in an hour.",
@@ -1435,6 +1440,16 @@
       "description": "",
       "url": "https://hawkacademy.co/resources/digital-pr-calendar-usa"
     },
+    "video gaps": {
+      "title": "Search Everywhere Gaps",
+      "description": "Free Claude skill: give it one buyer search and see who shows up on Google, AI answers, YouTube, Instagram, TikTok, Reddit and forums, a score out of 100 and the next video to make.",
+      "url": "https://hawkacademy.co/claude-seo-skills/search-everywhere-gaps"
+    },
+    "videogaps": {
+      "title": "Search Everywhere Gaps",
+      "description": "Free Claude skill: give it one buyer search and see who shows up on Google, AI answers, YouTube, Instagram, TikTok, Reddit and forums, a score out of 100 and the next video to make.",
+      "url": "https://hawkacademy.co/claude-seo-skills/search-everywhere-gaps"
+    },
     "website check": {
       "title": "Website Score Check",
       "description": "Rate your website 0-5 on the 5 features every site winning on Google has. Based on a study of 400 websites.",
@@ -1519,5 +1534,5 @@
       }
     }
   ],
-  "generatedAt": "2026-12-02T15:53:15.755Z"
+  "generatedAt": "2026-12-02T20:49:16.798Z"
 }
