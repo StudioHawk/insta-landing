@@ -1087,8 +1087,8 @@
     },
     "relevance": {
       "title": "The SOURCE Framework: How to Rank in AI Search",
-      "description": "SOURCE is StudioHawk's six-pillar framework for ranking in AI search: Structure, Offsite, Uniqueness, Relevance, Credibility, Evaluation. The formula, the order to run it, and the free tools for each pillar.",
-      "url": "https://hawkacademy.co/seo-guides/sourc-e-framework"
+      "description": "SOURCE is StudioHawk's six-pillar framework for ranking in AI search: Structure, Offsite, Uniqueness, Relevance, Credibility, Evaluation. How the six fit together, the order to run them, and the free tools for each pillar.",
+      "url": "https://hawkacademy.co/seo-guides/source-framework"
     },
     "render me": {
       "title": "Can AI See Your Page?",
@@ -1292,13 +1292,13 @@
     },
     "source me": {
       "title": "The SOURCE Framework: How to Rank in AI Search",
-      "description": "SOURCE is StudioHawk's six-pillar framework for ranking in AI search: Structure, Offsite, Uniqueness, Relevance, Credibility, Evaluation. The formula, the order to run it, and the free tools for each pillar.",
-      "url": "https://hawkacademy.co/seo-guides/sourc-e-framework"
+      "description": "SOURCE is StudioHawk's six-pillar framework for ranking in AI search: Structure, Offsite, Uniqueness, Relevance, Credibility, Evaluation. How the six fit together, the order to run them, and the free tools for each pillar.",
+      "url": "https://hawkacademy.co/seo-guides/source-framework"
     },
     "sourceme": {
       "title": "The SOURCE Framework: How to Rank in AI Search",
-      "description": "SOURCE is StudioHawk's six-pillar framework for ranking in AI search: Structure, Offsite, Uniqueness, Relevance, Credibility, Evaluation. The formula, the order to run it, and the free tools for each pillar.",
-      "url": "https://hawkacademy.co/seo-guides/sourc-e-framework"
+      "description": "SOURCE is StudioHawk's six-pillar framework for ranking in AI search: Structure, Offsite, Uniqueness, Relevance, Credibility, Evaluation. How the six fit together, the order to run them, and the free tools for each pillar.",
+      "url": "https://hawkacademy.co/seo-guides/source-framework"
     },
     "speedy": {
       "title": "Focusing on Page Speed Scores is Killing Your AI SEO",
@@ -1534,5 +1534,5 @@
       }
     }
   ],
-  "generatedAt": "2026-12-02T20:49:16.798Z"
+  "generatedAt": "2026-12-03T20:23:00.529Z"
 }
