@@ -1490,13 +1490,22 @@
     "backlinks",
     "backlink",
     "dpr",
+    "global",
     "listing",
     "news",
-    "global",
     "listings",
     "technical"
   ],
   "youtubeVideos": [
+    {
+      "id": "PfZfh5QajPg",
+      "title": "I Read Every Google Algorithm Update. Here's How to Survive the Next One",
+      "url": "https://youtu.be/PfZfh5QajPg",
+      "thumbnails": {
+        "medium": "https://i.ytimg.com/vi/PfZfh5QajPg/mqdefault.jpg",
+        "maxres": "https://i.ytimg.com/vi/PfZfh5QajPg/maxresdefault.jpg"
+      }
+    },
     {
       "id": "7KwayA-lQXY",
       "title": "How to Build a Topical Authority Map for SEO (Free Tool + Real Example)",
@@ -1523,16 +1532,7 @@
         "medium": "https://i.ytimg.com/vi/9V_mDZNAKak/mqdefault.jpg",
         "maxres": "https://i.ytimg.com/vi/9V_mDZNAKak/maxresdefault.jpg"
       }
-    },
-    {
-      "id": "HVh9Z-D__M4",
-      "title": "Under Oath, Google Admitted How It Really Ranks Websites",
-      "url": "https://youtu.be/HVh9Z-D__M4",
-      "thumbnails": {
-        "medium": "https://i.ytimg.com/vi/HVh9Z-D__M4/mqdefault.jpg",
-        "maxres": "https://i.ytimg.com/vi/HVh9Z-D__M4/maxresdefault.jpg"
-      }
     }
   ],
-  "generatedAt": "2026-12-07T01:39:48.268Z"
+  "generatedAt": "2026-12-08T06:37:24.945Z"
 }
