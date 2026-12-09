@@ -555,6 +555,11 @@
       "description": "Audit for restaurants and hospitality covering menu content, map embeds, booking flow, and review management.",
       "url": "https://hawkacademy.co/claude-seo-skills/restaurant-seo-audit"
     },
+    "forecast": {
+      "title": "Search Console Quick Start",
+      "description": "",
+      "url": "https://hawkacademy.co/claude-seo-skills/gsc-quick-start"
+    },
     "frog": {
       "title": "Screaming Frog Analyser",
       "description": "Built for Screaming Frog v24's new MCP server: Claude drives the crawl, then weights every broken page, redirect chain, and indexability conflict by the link equity it touches. Big three fixes, effort estimates, this-week action plan. Pasted exports work too.",
@@ -1534,5 +1539,5 @@
       }
     }
   ],
-  "generatedAt": "2026-12-09T04:29:00.980Z"
+  "generatedAt": "2026-12-09T04:47:34.392Z"
 }
