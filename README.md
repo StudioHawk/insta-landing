@@ -43,6 +43,7 @@ Query the misses to find words being said on camera that the map does not know.
 - `avatar.jpg` (240px), `icon-192.png`, `apple-touch-icon.png`, `og.jpg` (1200x630 share image).
 - `data.json`: built by the Action. Never hand-edit; it is overwritten on the next run.
 - `scripts/refresh-data.mjs`: the build. Plain Node 20+, no dependencies.
+- `scripts/clean-url.mjs`: unwraps login-page links on other sites (chatgpt.com/auth/login?next=... becomes the page itself, minus that site's tracking). Test: `node --test scripts/clean-url.test.mjs`.
 - `.github/workflows/refresh-youtube.yml`: schedule + deploy.
 
 ## How to edit

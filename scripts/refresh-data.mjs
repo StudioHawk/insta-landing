@@ -31,6 +31,7 @@ import path from "path";
 import { createHash } from "crypto";
 import { inflateRawSync } from "zlib";
 import { fileURLToPath } from "url";
+import { unwrapLoginWall } from "./clean-url.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const DATA_PATH = path.join(__dirname, "..", "data.json");
@@ -140,7 +141,9 @@ async function resolveUrl(raw) {
       // Drain the body so the connection can be reused.
       try { await res.arrayBuffer(); } catch { /* ignore */ }
     } else {
-      out = start.toString();
+      // Not ours: keep it as authored, except a login page wrapping the real
+      // destination (see clean-url.mjs).
+      out = unwrapLoginWall(start.toString());
     }
   } catch (err) {
     console.warn(`  ! could not resolve ${raw}: ${err.message}`);
