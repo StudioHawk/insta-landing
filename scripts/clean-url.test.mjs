@@ -10,10 +10,17 @@ test("ChatGPT login wall with OpenAI tracking becomes the clean business hub URL
   assert.equal(unwrapLoginWall(live), "https://chatgpt.com/business-hub");
 });
 
-test("other login shapes unwrap too", () => {
-  assert.equal(unwrapLoginWall("https://example.com/login?redirect=/dashboard"), "https://example.com/dashboard");
-  assert.equal(unwrapLoginWall("https://example.com/signin?return_to=https%3A%2F%2Fexample.com%2Fa%2Fb%3Fx%3D1"), "https://example.com/a/b");
-  assert.equal(unwrapLoginWall("https://example.com/users/sign-in/?continue=%2Fhome"), "https://example.com/home");
+test("login walls on other sites are left exactly as authored", () => {
+  for (const raw of [
+    "https://example.com/login?redirect=/dashboard",
+    "https://example.com/signin?return_to=https%3A%2F%2Fexample.com%2Fa%2Fb%3Fx%3D1",
+    "https://example.com/login?next=%2Fwatch%3Fv%3D123",
+    "https://partner.example/login?next=%2Foffer%3Futm_content%3Dharry-sanders%23top",
+  ]) assert.equal(unwrapLoginWall(raw), raw);
+});
+
+test("a ChatGPT login wall to another ChatGPT page unwraps", () => {
+  assert.equal(unwrapLoginWall("https://chatgpt.com/auth/login?next=%2Fgpts"), "https://chatgpt.com/gpts");
 });
 
 test("a partner link with our own UTMs is left exactly as authored", () => {
@@ -22,7 +29,7 @@ test("a partner link with our own UTMs is left exactly as authored", () => {
 });
 
 test("a login page that points at another site is not followed", () => {
-  const raw = "https://example.com/login?next=https%3A%2F%2Fevil.example.net%2F";
+  const raw = "https://chatgpt.com/auth/login?next=https%3A%2F%2Fevil.example.net%2F";
   assert.equal(unwrapLoginWall(raw), raw);
 });
 

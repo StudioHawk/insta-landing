@@ -16,12 +16,13 @@
  */
 
 const LOGIN_PATH = /^\/(?:(?:auth|account|accounts|u|user|users)\/)?(?:log-?in|sign-?in)\/?$/i;
+const UNWRAP_HOSTS = new Set(["chatgpt.com"]);
 const NEXT_PARAMS = ["next", "redirect", "redirect_to", "redirect_url", "return_to", "returnTo", "returnUrl", "continue"];
 
 export function unwrapLoginWall(raw) {
   let u;
   try { u = new URL(raw); } catch { return raw; }
-  if (!LOGIN_PATH.test(u.pathname)) return raw;
+  if (!UNWRAP_HOSTS.has(u.hostname) || !LOGIN_PATH.test(u.pathname)) return raw;
   for (const name of NEXT_PARAMS) {
     const value = u.searchParams.get(name);
     if (!value) continue;
