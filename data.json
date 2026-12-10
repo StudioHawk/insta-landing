@@ -283,12 +283,12 @@
     "claim gpt": {
       "title": "ChatGPT business profile (OpenAI)",
       "description": "Claim your free ChatGPT business profile and see how often ChatGPT mentions you.",
-      "url": "https://chatgpt.com/auth/login?next=%2Fbusiness-hub%3Futm_source%3Dopenai%26utm_medium%3Dweb%26utm_campaign%3Dbusiness_agents_launch%26utm_content%3Dsmb_launch_primary_cta_term%253Doaitocgpt1%26openaicom-did%3Dd01cdbda-3846-4497-8a67-2cca545ccfd8%26openaicom_referred%3Dtrue"
+      "url": "https://chatgpt.com/business-hub"
     },
     "claimgpt": {
       "title": "ChatGPT business profile (OpenAI)",
       "description": "Claim your free ChatGPT business profile and see how often ChatGPT mentions you.",
-      "url": "https://chatgpt.com/auth/login?next=%2Fbusiness-hub%3Futm_source%3Dopenai%26utm_medium%3Dweb%26utm_campaign%3Dbusiness_agents_launch%26utm_content%3Dsmb_launch_primary_cta_term%253Doaitocgpt1%26openaicom-did%3Dd01cdbda-3846-4497-8a67-2cca545ccfd8%26openaicom_referred%3Dtrue"
+      "url": "https://chatgpt.com/business-hub"
     },
     "clairty": {
       "title": "Clarity AI Bot Auditor",
@@ -1544,5 +1544,5 @@
       }
     }
   ],
-  "generatedAt": "2026-12-10T08:41:05.239Z"
+  "generatedAt": "2026-12-10T11:34:34.439Z"
 }
