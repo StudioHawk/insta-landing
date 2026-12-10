@@ -1050,6 +1050,11 @@
       "description": "Earning high-quality editorial backlinks through data-driven digital PR and newsworthy content campaigns.",
       "url": "https://hawkacademy.co/seo-guides/digital-pr-link-building"
     },
+    "preflight": {
+      "title": "Preflight: 10 AI SEO Audit Prompts I Run Before Touching a Site",
+      "description": "10 free AI SEO audit prompts to run before you touch a site: offer vs SEO, keywords tied to revenue, indexing, brand mentions, AI citations, a five-fix shortlist, a change log and honest 30 and 90 day expectations.",
+      "url": "https://hawkacademy.co/ai-seo-prompts/preflight"
+    },
     "product led": {
       "title": "SaaS SEO Audit",
       "description": "Audit for SaaS companies covering feature pages, use-case pages, comparison pages, and product-led content.",
@@ -1539,5 +1544,5 @@
       }
     }
   ],
-  "generatedAt": "2026-12-09T04:47:34.392Z"
+  "generatedAt": "2026-12-10T01:25:47.104Z"
 }
