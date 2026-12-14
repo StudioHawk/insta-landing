@@ -170,6 +170,21 @@
       "description": "Audit for restaurants and hospitality covering menu content, map embeds, booking flow, and review management.",
       "url": "https://hawkacademy.co/claude-seo-skills/restaurant-seo-audit"
     },
+    "botdoor": {
+      "title": "AI Crawler Access: robots.txt",
+      "description": "Free Claude skill: reads your robots.txt the way AI crawlers do and shows which of 18 crawlers can reach your priority pages and every sitemap section, quoting the line that decides each one.",
+      "url": "https://hawkacademy.co/claude-seo-skills/ai-crawler-access"
+    },
+    "bothways": {
+      "title": "What Disappears Without JavaScript",
+      "description": "Free Claude skill: compares each priority page&#x27;s raw HTML with the page after JavaScript runs, and shows the share of text lost, the missing passages, and whether the headline, links, price and phone need JavaScript.",
+      "url": "https://hawkacademy.co/claude-seo-skills/javascript-text-check"
+    },
+    "botview": {
+      "title": "The 30-Second AI Crawler Test",
+      "description": "Free Claude skill: runs Be the SOURCE&#x27;s 30-second test on up to 10 priority pages. It asks for each page as six AI and search crawlers, then checks your headline is in what came back.",
+      "url": "https://hawkacademy.co/claude-seo-skills/ai-crawler-test"
+    },
     "brand trust": {
       "title": "Google Trust Check",
       "description": "See what Google actually reads on your website. Get 4 trust scores and 3 fixes you can do this week.",
@@ -179,6 +194,16 @@
       "title": "Content Brief & Draft",
       "description": "Turn a target keyword into a full content brief and first draft. Includes outline, word count, semantic terms, and internal linking plan.",
       "url": "https://hawkacademy.co/claude-seo-skills/content-brief-draft"
+    },
+    "buyerlist": {
+      "title": "Your Rank Tracker Can't See ChatGPT",
+      "description": "Free Claude skill: turns your keyword list into the 20 to 40 questions buyers ask ChatGPT, Gemini, Google AI Mode and Claude, writes a monthly tracking sheet, and scores the answers you paste back.",
+      "url": "https://hawkacademy.co/claude-seo-skills/buyer-question-list"
+    },
+    "byadmin": {
+      "title": "Google Trust Check",
+      "description": "See what Google actually reads on your website. Get 4 trust scores and 3 fixes you can do this week.",
+      "url": "https://hawkacademy.co/claude-seo-skills/google-trust"
     },
     "calculator": {
       "title": "Calculator Page Builder",
@@ -339,6 +364,11 @@
       "title": "Free Backlinks and Listings for Australian Health Practices",
       "description": "16 free backlinks and listings for Australian health practices: the National Health Services Directory, Ahpra and booking platforms, checked 25 Sep 2026.",
       "url": "https://hawkacademy.co/resources/free-backlinks-for-health-practices"
+    },
+    "closetab": {
+      "title": "Is My Page Speed Really A Problem?",
+      "description": "Check whether your page speed score is really holding you back. Free tool, real visitor data, benchmarked against the sites ranking in your niche.",
+      "url": "https://hawkacademy.co/seo-tools/is-my-page-speed-really-a-problem/"
     },
     "cls": {
       "title": "Core Web Vitals: A Practical Optimisation Checklist",
@@ -550,10 +580,20 @@
       "description": "",
       "url": "https://hawkacademy.co/claude-seo-skills/gsc-quick-start"
     },
+    "foundername": {
+      "title": "AI SEO for B2B: Get Cited by AI",
+      "description": "Harry's video: AI SEO for B2B, the complete strategy to get cited by AI.",
+      "url": "https://www.youtube.com/watch?v=UyWZRvGKI4A"
+    },
     "frog": {
       "title": "Screaming Frog Analyser",
       "description": "Built for Screaming Frog v24's new MCP server: Claude drives the crawl, then weights every broken page, redirect chain, and indexability conflict by the link equity it touches. Big three fixes, effort estimates, this-week action plan. Pasted exports work too.",
       "url": "https://hawkacademy.co/claude-seo-skills/screaming-frog-analyser"
+    },
+    "fullrobot": {
+      "title": "8 AI SEO Predictions for 2026",
+      "description": "Harry's video: 8 AI SEO Predictions for 2026 (If Half Come True, You'll Dominate).",
+      "url": "https://www.youtube.com/watch?v=VFRGQNDziMM"
     },
     "ga4": {
       "title": "GA4 for SEO: The Metrics That Actually Matter",
@@ -635,6 +675,11 @@
       "description": "Set up Google Search Console in 5 minutes. Find striking distance keywords and the free traffic hiding in your data.",
       "url": "https://hawkacademy.co/claude-seo-skills/gsc-quick-start"
     },
+    "gravedigger": {
+      "title": "Find Your Sitemap Graveyard",
+      "description": "Free Claude skill: tests the URLs in your sitemaps (up to 300 by default, a stated sample above that) and finds the graveyard: 404s, redirects, noindex pages, wrong canonicals and robots.txt blocks, with what to do about each.",
+      "url": "https://hawkacademy.co/claude-seo-skills/sitemap-graveyard"
+    },
     "grounding": {
       "title": "SOURCE Grounding",
       "description": "Free Claude skill that sorts any list of SEO suggestions, from an AI agent, an audit tool or an agency, into approve, check first, park and drop, and names the one problem to fix for 90 days.",
@@ -660,6 +705,16 @@
       "description": "Hawk Academy — free SEO learning hub, courses, skills, and tools.",
       "url": "https://hawkacademy.co/"
     },
+    "heardabout": {
+      "title": "How to Measure AI Search Visibility (With Free Tools)",
+      "description": "AI visibility is measurable across four layers: crawl, retrieval, citation and traffic. The free measurement stack: Microsoft Clarity, Bing Citation Share, a prompt library and GA4. Set it up in an hour.",
+      "url": "https://hawkacademy.co/seo-guides/measure-ai-search-visibility"
+    },
+    "hirejuniors": {
+      "title": "The Hawk Academy SEO Roadmap",
+      "description": "The 10-step SEO roadmap StudioHawk uses to train a 120-person SEO agency. Maps every step to a free Hawk Academy guide, Claude skill, tool, and course module.",
+      "url": "https://hawkacademy.co/resources/seo-roadmap"
+    },
     "hospitality": {
       "title": "Restaurant SEO Audit",
       "description": "Audit for restaurants and hospitality covering menu content, map embeds, booking flow, and review management.",
@@ -681,6 +736,11 @@
       "url": "https://hawkacademy.co/claude-seo-skills/information-gain"
     },
     "info gain": {
+      "title": "Information Gain Finder",
+      "description": "Find where your content just repeats what Google already knows. Add the unique knowledge that only you can provide.",
+      "url": "https://hawkacademy.co/claude-seo-skills/information-gain"
+    },
+    "infogain": {
       "title": "Information Gain Finder",
       "description": "Find where your content just repeats what Google already knows. Add the unique knowledge that only you can provide.",
       "url": "https://hawkacademy.co/claude-seo-skills/information-gain"
@@ -840,6 +900,11 @@
       "description": "Audit for local service businesses covering service pages, location pages, trust signals, and Google Business Profile.",
       "url": "https://hawkacademy.co/claude-seo-skills/local-seo-audit"
     },
+    "mattcutts": {
+      "title": "6 Steps to Make Content Google & AI Can't Ignore",
+      "description": "Harry's video: 6 Steps to Make Content Google & AI Can't Ignore. Same video (and openinapp link) as SPICY.",
+      "url": "https://www.youtube.com/watch?v=OmVahNHLQQQ"
+    },
     "menu": {
       "title": "Restaurant SEO Audit",
       "description": "Audit for restaurants and hospitality covering menu content, map embeds, booking flow, and review management.",
@@ -935,6 +1000,11 @@
       "description": "Everything needed for ranking in search engines, from keyword research through on-page optimization.",
       "url": "https://hawkacademy.co/seo-guides/beginners-guide-to-seo-2026"
     },
+    "onehop": {
+      "title": "Canonicals and One-Hop Redirects",
+      "description": "Free Claude skill: follows your site&#x27;s URLs hop by hop and reads each page&#x27;s canonical, to find redirect chains, loops, home-page dumps and canonicals that point at a redirect, an error or a noindex page.",
+      "url": "https://hawkacademy.co/claude-seo-skills/redirect-canonical-check"
+    },
     "online store": {
       "title": "Ecommerce SEO Audit",
       "description": "Full on-page audit for online stores covering category pages, product pages, internal linking, and AI search readiness.",
@@ -954,6 +1024,11 @@
       "title": "Information Gain Finder",
       "description": "Find where your content just repeats what Google already knows. Add the unique knowledge that only you can provide.",
       "url": "https://hawkacademy.co/claude-seo-skills/information-gain"
+    },
+    "origintab": {
+      "title": "Page Speed for Real Visitors",
+      "description": "Free Claude skill: checks real visitors&#x27; Core Web Vitals (Chrome&#x27;s data on phones, latest 28 days) for your five priority sales pages on Google&#x27;s lines, beside the pages ranking above you.",
+      "url": "https://hawkacademy.co/claude-seo-skills/real-visitor-speed"
     },
     "outrank": {
       "title": "Competitor Gap Check",
@@ -1085,6 +1160,11 @@
       "description": "Five live SEO sessions with Matt Diamante, 26 to 30 October. Three fix your money page live. Ten dollars.",
       "url": "https://heytony.ca/rank-week-2026/?utm_source=instagram&utm_medium=partner&utm_campaign=rw-oct26&utm_content=harry-sanders"
     },
+    "realvisitors": {
+      "title": "The Biggest Lie in SEO: Page Speed Scores",
+      "description": "Harry's video: The Biggest Lie in SEO: Page Speed Scores (Do This Instead).",
+      "url": "https://www.youtube.com/watch?v=KO1PudJpXJU"
+    },
     "relevance": {
       "title": "The SOURCE Framework: How to Rank in AI Search",
       "description": "SOURCE is StudioHawk's six-pillar framework for ranking in AI search: Structure, Offsite, Uniqueness, Relevance, Credibility, Evaluation. How the six fit together, the order to run them, and the free tools for each pillar.",
@@ -1130,6 +1210,11 @@
       "description": "See what Google Ads really cost you over 3 years vs the free organic traffic you could be getting. Interactive calculator with industry CPC data.",
       "url": "https://hawkacademy.co/seo-tools/ad-spend-calculator"
     },
+    "roomkey": {
+      "title": "How to Measure AI Search Visibility (With Free Tools)",
+      "description": "AI visibility is measurable across four layers: crawl, retrieval, citation and traffic. The free measurement stack: Microsoft Clarity, Bing Citation Share, a prompt library and GA4. Set it up in an hour.",
+      "url": "https://hawkacademy.co/seo-guides/measure-ai-search-visibility"
+    },
     "rule book": {
       "title": "How Google Really Ranks Websites (I Read Their Secret 182-Page Rulebook)",
       "description": "",
@@ -1149,6 +1234,11 @@
       "title": "Free Backlinks and Listings for SaaS and Software",
       "description": "15 free backlinks and listings for SaaS and software companies: G2, Capterra, TrustRadius, launch sites and more, checked 25 Sep 2026.",
       "url": "https://hawkacademy.co/resources/free-backlinks-for-saas"
+    },
+    "samestory": {
+      "title": "Schema That Contradicts the Page",
+      "description": "Free Claude skill: puts each fact in your JSON-LD next to what your page shows (price, phone, address, hours, stock, ratings, author, dates) and flags every contradiction with the evidence.",
+      "url": "https://hawkacademy.co/claude-seo-skills/schema-truth-check"
     },
     "score": {
       "title": "Website Score Check",
@@ -1534,5 +1624,5 @@
       }
     }
   ],
-  "generatedAt": "2026-12-14T01:52:01.420Z"
+  "generatedAt": "2026-12-14T03:14:53.034Z"
 }
