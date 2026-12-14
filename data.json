@@ -20,11 +20,6 @@
       "description": "Hawk Academy Workshop — live SEO workshop sessions.",
       "url": "https://hawkacademy.co/workshop"
     },
-    "ad spend": {
-      "title": "Ad Spend Calculator",
-      "description": "See what Google Ads really cost you over 3 years vs the free organic traffic you could be getting. Interactive calculator with industry CPC data.",
-      "url": "https://hawkacademy.co/seo-tools/ad-spend-calculator"
-    },
     "ads": {
       "title": "Ad Spend Calculator",
       "description": "See what Google Ads really cost you over 3 years vs the free organic traffic you could be getting. Interactive calculator with industry CPC data.",
@@ -434,11 +429,6 @@
       "title": "Ad Spend Calculator",
       "description": "See what Google Ads really cost you over 3 years vs the free organic traffic you could be getting. Interactive calculator with industry CPC data.",
       "url": "https://hawkacademy.co/seo-tools/ad-spend-calculator"
-    },
-    "crawl": {
-      "title": "AI Crawler Access Checker",
-      "description": "Paste your domain and see in one click whether GPTBot, ClaudeBot, PerplexityBot and 13 other AI crawlers are allowed in by your robots.txt, or quietly blocked by it. Free, no login. From Hawk Academy.",
-      "url": "https://hawkacademy.co/seo-tools/ai-crawler-access-checker/"
     },
     "crawl budget": {
       "title": "Site Architecture and Crawl Budget",
@@ -1499,10 +1489,10 @@
   "popular": [
     "backlinks",
     "backlink",
-    "dpr",
     "global",
     "listing",
     "news",
+    "dpr",
     "listings",
     "technical"
   ],
@@ -1544,5 +1534,5 @@
       }
     }
   ],
-  "generatedAt": "2026-12-13T08:20:05.963Z"
+  "generatedAt": "2026-12-14T01:52:01.420Z"
 }
