@@ -690,6 +690,11 @@
       "description": "Set up Google Search Console in 5 minutes. Find striking distance keywords and the free traffic hiding in your data.",
       "url": "https://hawkacademy.co/claude-seo-skills/gsc-quick-start"
     },
+    "gscfinder": {
+      "title": "Striking Distance Finder",
+      "description": "Find the pages Google almost ranked, and what to fix first on each one",
+      "url": "https://hawkacademy.co/claude-seo-skills/striking-distance-finder"
+    },
     "hawk academy": {
       "title": "Hawk Academy",
       "description": "Hawk Academy — free SEO learning hub, courses, skills, and tools.",
@@ -1624,5 +1629,5 @@
       }
     }
   ],
-  "generatedAt": "2026-12-14T08:51:02.336Z"
+  "generatedAt": "2026-12-15T06:22:50.852Z"
 }
