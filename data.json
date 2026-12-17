@@ -190,6 +190,11 @@
       "description": "See what Google actually reads on your website. Get 4 trust scores and 3 fixes you can do this week.",
       "url": "https://hawkacademy.co/claude-seo-skills/google-trust"
     },
+    "brandcheck": {
+      "title": "Entity SEO Auditor",
+      "description": "Check if Google knows who your business is",
+      "url": "https://hawkacademy.co/claude-seo-skills/entity-seo-auditor"
+    },
     "brief": {
       "title": "Content Brief & Draft",
       "description": "Turn a target keyword into a full content brief and first draft. Includes outline, word count, semantic terms, and internal linking plan.",
@@ -199,6 +204,11 @@
       "title": "Your Rank Tracker Can't See ChatGPT",
       "description": "Free Claude skill: turns your keyword list into the 20 to 40 questions buyers ask ChatGPT, Gemini, Google AI Mode and Claude, writes a monthly tracking sheet, and scores the answers you paste back.",
       "url": "https://hawkacademy.co/claude-seo-skills/buyer-question-list"
+    },
+    "buyermatch": {
+      "title": "Does My Page Match My ICP?",
+      "description": "Score your page against the person you're selling to",
+      "url": "https://hawkacademy.co/claude-seo-skills/does-my-page-match-my-icp"
     },
     "byadmin": {
       "title": "Google Trust Check",
@@ -269,6 +279,11 @@
       "title": "Ecommerce SEO Audit",
       "description": "Full on-page audit for online stores covering category pages, product pages, internal linking, and AI search readiness.",
       "url": "https://hawkacademy.co/claude-seo-skills/ecommerce-seo-audit"
+    },
+    "categoryfix": {
+      "title": "Category Page Optimizer",
+      "description": "Get the intro and buying guide for your category page written for you",
+      "url": "https://hawkacademy.co/claude-seo-skills/category-page-optimizer"
     },
     "chatgpt": {
       "title": "Optimising for ChatGPT, Perplexity, and LLM-Powered Search",
@@ -430,6 +445,11 @@
       "description": "Structuring pillar pages and supporting content to build topical authority and dominate search results.",
       "url": "https://hawkacademy.co/seo-guides/content-hub-topic-clusters"
     },
+    "copystack": {
+      "title": "Your Rank Tracker Can't See ChatGPT",
+      "description": "Three free tools that get better website copy out of Claude",
+      "url": "https://hawkacademy.co/claude-seo-skills/buyer-question-list"
+    },
     "core": {
       "title": "The Core SEO Skills Pack",
       "description": "Free Core SEO Skills Pack for Claude: four skills in one download for technical audits, content briefs, data PR outreach and the 3 Ranking Laws Auditor.",
@@ -489,6 +509,11 @@
       "title": "Data PR & Outreach",
       "description": "Generate data-driven PR angles from your own data. Creates pitches, outreach emails, and target journalist lists for link building.",
       "url": "https://hawkacademy.co/claude-seo-skills/data-pr-outreach"
+    },
+    "datecheck": {
+      "title": "Content Decay Detector",
+      "description": "Find the old pages that need a real update, and the ones to leave alone",
+      "url": "https://hawkacademy.co/claude-seo-skills/content-decay-detector"
     },
     "digital pr": {
       "title": "Digital PR for Link Building: Strategies That Scale",
@@ -835,10 +860,20 @@
       "description": "Free Claude skill: turns a topic into a content brief and first draft, with gaps marked for your own expertise",
       "url": "https://hawkacademy.co/claude-seo-skills/content-brief-draft"
     },
+    "liftcheck": {
+      "title": "Page Lift Check",
+      "description": "Score your page out of 12 and get the first three fixes",
+      "url": "https://hawkacademy.co/claude-seo-skills/page-lift-check"
+    },
     "link building": {
       "title": "Digital PR for Link Building: Strategies That Scale",
       "description": "Earning high-quality editorial backlinks through data-driven digital PR and newsworthy content campaigns.",
       "url": "https://hawkacademy.co/seo-guides/digital-pr-link-building"
+    },
+    "linkplan": {
+      "title": "Internal Linking",
+      "description": "Find the links your own website is missing, written for you",
+      "url": "https://hawkacademy.co/claude-seo-skills/internal-linking"
     },
     "links": {
       "title": "Digital PR for Link Building: Strategies That Scale",
@@ -1165,6 +1200,11 @@
       "description": "Five live SEO sessions with Matt Diamante, 26 to 30 October. Three fix your money page live. Ten dollars.",
       "url": "https://heytony.ca/rank-week-2026/?utm_source=instagram&utm_medium=partner&utm_campaign=rw-oct26&utm_content=harry-sanders"
     },
+    "readmynumbers": {
+      "title": "Claude MCP Servers for SEO: Connect Claude to Your SEO Data",
+      "description": "Connect Claude to your website's numbers for free, with the questions to ask",
+      "url": "https://hawkacademy.co/seo-guides/claude-mcp-servers-for-seo"
+    },
     "realvisitors": {
       "title": "The Biggest Lie in SEO: Page Speed Scores",
       "description": "Harry's video: The Biggest Lie in SEO: Page Speed Scores (Do This Instead).",
@@ -1234,6 +1274,11 @@
       "title": "B2B SEO Audit",
       "description": "Audit for B2B services covering service pages, thought leadership, case studies, and lead generation paths.",
       "url": "https://hawkacademy.co/claude-seo-skills/b2b-seo-audit"
+    },
+    "saasaudit": {
+      "title": "SaaS SEO Audit",
+      "description": "Check your software company's website for Google and AI search",
+      "url": "https://hawkacademy.co/claude-seo-skills/saas-seo-audit"
     },
     "saaslinks": {
       "title": "Free Backlinks and Listings for SaaS and Software",
@@ -1345,6 +1390,11 @@
       "description": "Full technical audit of your site. Checks crawlability, indexation, Core Web Vitals, schema, and internal linking with prioritised fixes.",
       "url": "https://hawkacademy.co/claude-seo-skills/technical-seo-audit"
     },
+    "siteplan": {
+      "title": "Information Architecture Builder",
+      "description": "Plan your website's pages and how they fit together",
+      "url": "https://hawkacademy.co/claude-seo-skills/information-architecture"
+    },
     "skillset": {
       "title": "12 free Claude skills every SEO should use",
       "description": "12 free Claude skills to find what&#x27;s broken on your site, get found in AI search and win more clicks. Free downloads from Hawk Academy.",
@@ -1443,6 +1493,11 @@
     "title tag": {
       "title": "Title Tag Optimizer",
       "description": "Get more clicks from the same rankings. Generates optimised title tags using 5 proven formulas.",
+      "url": "https://hawkacademy.co/claude-seo-skills/title-tag-optimizer"
+    },
+    "titlefix": {
+      "title": "Title Tag Optimizer",
+      "description": "Rewrite your page titles so more people click on Google",
       "url": "https://hawkacademy.co/claude-seo-skills/title-tag-optimizer"
     },
     "topic": {
@@ -1629,5 +1684,5 @@
       }
     }
   ],
-  "generatedAt": "2026-12-16T09:03:30.678Z"
+  "generatedAt": "2026-12-17T01:14:44.323Z"
 }
