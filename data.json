@@ -1155,6 +1155,11 @@
       "description": "Earning high-quality editorial backlinks through data-driven digital PR and newsworthy content campaigns.",
       "url": "https://hawkacademy.co/seo-guides/digital-pr-link-building"
     },
+    "predictions": {
+      "title": "I Predicted SEO Changes in 2026",
+      "description": "Harry's video: I Predicted SEO Changes in 2026. Here's What I Got Wrong.",
+      "url": "https://www.youtube.com/watch?v=MPxcewVyRZo"
+    },
     "preflight": {
       "title": "Preflight: 10 AI SEO Audit Prompts I Run Before Touching a Site",
       "description": "10 free AI SEO audit prompts to run before you touch a site: offer vs SEO, keywords tied to revenue, indexing, brand mentions, AI citations, a five-fix shortlist, a change log and honest 30 and 90 day expectations.",
@@ -1648,6 +1653,15 @@
   ],
   "youtubeVideos": [
     {
+      "id": "MPxcewVyRZo",
+      "title": "I Predicted SEO Changes in 2026. Here's What I Got Wrong",
+      "url": "https://youtu.be/MPxcewVyRZo",
+      "thumbnails": {
+        "medium": "https://i.ytimg.com/vi/MPxcewVyRZo/mqdefault.jpg",
+        "maxres": "https://i.ytimg.com/vi/MPxcewVyRZo/maxresdefault.jpg"
+      }
+    },
+    {
       "id": "PfZfh5QajPg",
       "title": "I Read Every Google Algorithm Update. Here's How to Survive the Next One",
       "url": "https://youtu.be/PfZfh5QajPg",
@@ -1673,16 +1687,7 @@
         "medium": "https://i.ytimg.com/vi/OmVahNHLQQQ/mqdefault.jpg",
         "maxres": "https://i.ytimg.com/vi/OmVahNHLQQQ/maxresdefault.jpg"
       }
-    },
-    {
-      "id": "9V_mDZNAKak",
-      "title": "What Everyone Missed in the Google API Leak (Still Nobody Is Using It)",
-      "url": "https://youtu.be/9V_mDZNAKak",
-      "thumbnails": {
-        "medium": "https://i.ytimg.com/vi/9V_mDZNAKak/mqdefault.jpg",
-        "maxres": "https://i.ytimg.com/vi/9V_mDZNAKak/maxresdefault.jpg"
-      }
     }
   ],
-  "generatedAt": "2026-12-17T23:17:38.220Z"
+  "generatedAt": "2026-12-18T03:10:15.817Z"
 }
