@@ -86,14 +86,14 @@
       "url": "https://hawkacademy.co/resources/digital-pr-ideation-sheet"
     },
     "api leak": {
-      "title": "What Everyone Missed in the Google API Leak",
-      "description": "The 5 things everyone missed in Google's leaked ranking documents, and what to do about each one.",
-      "url": "https://yt.oia.bio/APILEAK"
+      "title": "Search the Google API Leak",
+      "description": "Search the 2024 Google API leak for free, plus Harry's video on the 5 things everyone missed.",
+      "url": "https://hawkacademy.co/claude-seo-skills/whats-my-website-missing"
     },
     "apileak": {
-      "title": "What Everyone Missed in the Google API Leak",
-      "description": "The 5 things everyone missed in Google's leaked ranking documents, and what to do about each one.",
-      "url": "https://yt.oia.bio/APILEAK"
+      "title": "Search the Google API Leak",
+      "description": "Search the 2024 Google API leak for free, plus Harry's video on the 5 things everyone missed.",
+      "url": "https://hawkacademy.co/claude-seo-skills/whats-my-website-missing"
     },
     "audit": {
       "title": "Website Score Check",
@@ -1645,11 +1645,11 @@
     "backlink",
     "backlinks",
     "global",
-    "listing",
     "news",
+    "listing",
     "listings",
     "technical",
-    "cls"
+    "blueprint"
   ],
   "youtubeVideos": [
     {
@@ -1689,5 +1689,5 @@
       }
     }
   ],
-  "generatedAt": "2026-12-20T23:00:03.816Z"
+  "generatedAt": "2026-12-22T01:39:47.993Z"
 }
