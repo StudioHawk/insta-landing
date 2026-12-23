@@ -1668,6 +1668,15 @@
   ],
   "youtubeVideos": [
     {
+      "id": "I7EXYWcc6yc",
+      "title": "GEO vs SEO: You've Been Sold a Lie. Here's What Actually Works",
+      "url": "https://youtu.be/I7EXYWcc6yc",
+      "thumbnails": {
+        "medium": "https://i.ytimg.com/vi/I7EXYWcc6yc/mqdefault.jpg",
+        "maxres": "https://i.ytimg.com/vi/I7EXYWcc6yc/maxresdefault.jpg"
+      }
+    },
+    {
       "id": "2PQ4tF-smvU",
       "title": "What Are Backlinks? SEO Explained in 25 Seconds #Shorts",
       "url": "https://youtu.be/2PQ4tF-smvU",
@@ -1693,16 +1702,7 @@
         "medium": "https://i.ytimg.com/vi/PfZfh5QajPg/mqdefault.jpg",
         "maxres": "https://i.ytimg.com/vi/PfZfh5QajPg/maxresdefault.jpg"
       }
-    },
-    {
-      "id": "7KwayA-lQXY",
-      "title": "How to Build a Topical Authority Map for SEO (Free Tool + Real Example)",
-      "url": "https://youtu.be/7KwayA-lQXY",
-      "thumbnails": {
-        "medium": "https://i.ytimg.com/vi/7KwayA-lQXY/mqdefault.jpg",
-        "maxres": "https://i.ytimg.com/vi/7KwayA-lQXY/maxresdefault.jpg"
-      }
     }
   ],
-  "generatedAt": "2026-12-23T02:56:40.442Z"
+  "generatedAt": "2026-12-23T23:55:25.182Z"
 }
