@@ -1325,6 +1325,11 @@
       "description": "Set up SEO Gets free, connect Google Search Console, add your brand terms, then split your clicks into branded and non-branded to see who's new.",
       "url": "https://hawkacademy.co/resources/seo-gets-setup-guide"
     },
+    "seoteam": {
+      "title": "11 Free SEO Templates",
+      "description": "11 free SEO templates you can copy in one click, no email wall. Audit checklist, content brief, monthly report, technical checklist and more. The real templates an agency of 120+ people uses.",
+      "url": "https://hawkacademy.co/seo-templates"
+    },
     "serp": {
       "title": "Title Tag Optimizer",
       "description": "Get more clicks from the same rankings. Generates optimised title tags using 5 proven formulas.",
@@ -1653,6 +1658,15 @@
   ],
   "youtubeVideos": [
     {
+      "id": "2PQ4tF-smvU",
+      "title": "What Are Backlinks? SEO Explained in 25 Seconds #Shorts",
+      "url": "https://youtu.be/2PQ4tF-smvU",
+      "thumbnails": {
+        "medium": "https://i.ytimg.com/vi/2PQ4tF-smvU/mqdefault.jpg",
+        "maxres": "https://i.ytimg.com/vi/2PQ4tF-smvU/maxresdefault.jpg"
+      }
+    },
+    {
       "id": "MPxcewVyRZo",
       "title": "I Predicted SEO Changes in 2026. Here's What I Got Wrong",
       "url": "https://youtu.be/MPxcewVyRZo",
@@ -1678,16 +1692,7 @@
         "medium": "https://i.ytimg.com/vi/7KwayA-lQXY/mqdefault.jpg",
         "maxres": "https://i.ytimg.com/vi/7KwayA-lQXY/maxresdefault.jpg"
       }
-    },
-    {
-      "id": "OmVahNHLQQQ",
-      "title": "6 Steps to Make Content Google & AI Can't Ignore",
-      "url": "https://youtu.be/OmVahNHLQQQ",
-      "thumbnails": {
-        "medium": "https://i.ytimg.com/vi/OmVahNHLQQQ/mqdefault.jpg",
-        "maxres": "https://i.ytimg.com/vi/OmVahNHLQQQ/maxresdefault.jpg"
-      }
     }
   ],
-  "generatedAt": "2026-12-22T01:56:38.644Z"
+  "generatedAt": "2026-12-23T00:05:58.285Z"
 }
