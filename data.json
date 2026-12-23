@@ -1310,6 +1310,11 @@
       "description": "Set up Google Search Console in 5 minutes. Find striking distance keywords and the free traffic hiding in your data.",
       "url": "https://hawkacademy.co/claude-seo-skills/gsc-quick-start"
     },
+    "searchcheck": {
+      "title": "AI Visibility Check",
+      "description": "",
+      "url": "https://hawkacademy.co/claude-seo-skills/ai-visibility"
+    },
     "seemypage": {
       "title": "Can AI See Your Page?",
       "description": "Paste a URL and see in one click whether your content is visible to AI crawlers that do not run JavaScript (GPTBot, ClaudeBot, PerplexityBot). Checks the raw HTML for your heading, content, links and schema. Free, no login.",
@@ -1699,5 +1704,5 @@
       }
     }
   ],
-  "generatedAt": "2026-12-23T00:35:06.099Z"
+  "generatedAt": "2026-12-23T02:56:40.442Z"
 }
