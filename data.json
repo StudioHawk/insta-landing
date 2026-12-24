@@ -1211,7 +1211,7 @@
       "url": "https://heytony.ca/rank-week-2026/?utm_source=instagram&utm_medium=partner&utm_campaign=rw-oct26&utm_content=harry-sanders"
     },
     "readmynumbers": {
-      "title": "Claude MCP Servers for SEO: Connect Claude to Your SEO Data",
+      "title": "Claude Setup Guide",
       "description": "Connect Claude to your website's numbers for free, with the questions to ask",
       "url": "https://hawkacademy.co/seo-guides/claude-mcp-servers-for-seo"
     },
@@ -1325,10 +1325,20 @@
       "description": "Everything needed for ranking in search engines, from keyword research through on-page optimization.",
       "url": "https://hawkacademy.co/seo-guides/beginners-guide-to-seo-2026"
     },
+    "seo 2027": {
+      "title": "Claude Setup Guide",
+      "description": "Connect Claude to your website's numbers for free, so it can plan your SEO for 2027",
+      "url": "https://hawkacademy.co/seo-guides/claude-mcp-servers-for-seo"
+    },
     "seo basics": {
       "title": "The Complete Beginner's Guide to SEO in 2026",
       "description": "Everything needed for ranking in search engines, from keyword research through on-page optimization.",
       "url": "https://hawkacademy.co/seo-guides/beginners-guide-to-seo-2026"
+    },
+    "seo2027": {
+      "title": "Claude Setup Guide",
+      "description": "Connect Claude to your website's numbers for free, so it can plan your SEO for 2027",
+      "url": "https://hawkacademy.co/seo-guides/claude-mcp-servers-for-seo"
     },
     "seogets": {
       "title": "Set Up SEO Gets and Run the Brand Credit Check",
@@ -1714,5 +1724,5 @@
       }
     }
   ],
-  "generatedAt": "2026-12-24T04:31:59.835Z"
+  "generatedAt": "2026-12-24T05:16:43.032Z"
 }
