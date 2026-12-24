@@ -1335,6 +1335,11 @@
       "description": "Set up SEO Gets free, connect Google Search Console, add your brand terms, then split your clicks into branded and non-branded to see who's new.",
       "url": "https://hawkacademy.co/resources/seo-gets-setup-guide"
     },
+    "seomap": {
+      "title": "SEO Learning Roadmap",
+      "description": "The free 10-step roadmap StudioHawk trains its team on, with a free resource for every step.",
+      "url": "https://hawkacademy.co/resources/seo-roadmap"
+    },
     "seoteam": {
       "title": "11 Free SEO Templates",
       "description": "11 free SEO templates you can copy in one click, no email wall. Audit checklist, content brief, monthly report, technical checklist and more. The real templates an agency of 120+ people uses.",
@@ -1709,5 +1714,5 @@
       }
     }
   ],
-  "generatedAt": "2026-12-24T00:03:17.297Z"
+  "generatedAt": "2026-12-24T04:31:59.835Z"
 }
