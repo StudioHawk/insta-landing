@@ -1683,8 +1683,8 @@
     "news",
     "listing",
     "listings",
-    "technical",
-    "blueprint"
+    "blueprint",
+    "cls"
   ],
   "youtubeVideos": [
     {
@@ -1724,5 +1724,5 @@
       }
     }
   ],
-  "generatedAt": "2026-12-26T23:17:58.892Z"
+  "generatedAt": "2026-12-27T23:25:40.799Z"
 }
