@@ -1683,10 +1683,19 @@
     "news",
     "listing",
     "listings",
-    "blueprint",
-    "info"
+    "info",
+    "cls"
   ],
   "youtubeVideos": [
+    {
+      "id": "V_DaHzIULuw",
+      "title": "I've Run Every SEO Strategy. Here's My 2027 Tier List",
+      "url": "https://youtu.be/V_DaHzIULuw",
+      "thumbnails": {
+        "medium": "https://i.ytimg.com/vi/V_DaHzIULuw/mqdefault.jpg",
+        "maxres": "https://i.ytimg.com/vi/V_DaHzIULuw/maxresdefault.jpg"
+      }
+    },
     {
       "id": "I7EXYWcc6yc",
       "title": "GEO vs SEO: You've Been Sold a Lie. Here's What Actually Works",
@@ -1713,16 +1722,7 @@
         "medium": "https://i.ytimg.com/vi/MPxcewVyRZo/mqdefault.jpg",
         "maxres": "https://i.ytimg.com/vi/MPxcewVyRZo/maxresdefault.jpg"
       }
-    },
-    {
-      "id": "PfZfh5QajPg",
-      "title": "I Read Every Google Algorithm Update. Here's How to Survive the Next One",
-      "url": "https://youtu.be/PfZfh5QajPg",
-      "thumbnails": {
-        "medium": "https://i.ytimg.com/vi/PfZfh5QajPg/mqdefault.jpg",
-        "maxres": "https://i.ytimg.com/vi/PfZfh5QajPg/maxresdefault.jpg"
-      }
     }
   ],
-  "generatedAt": "2026-12-30T01:05:44.668Z"
+  "generatedAt": "2026-12-31T00:48:44.074Z"
 }
